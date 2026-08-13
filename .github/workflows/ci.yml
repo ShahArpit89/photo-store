@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
-      - uses: slackapi/slack-github-action@v2.1.1
+      - uses: slackapi/slack-github-action@v4.0.0
         continue-on-error: true
         with:
           webhook: ${{ secrets.SLACK_WEBHOOK_ACTIONS }}
